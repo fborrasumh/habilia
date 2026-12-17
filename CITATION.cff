@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Si usa este software, cítelo como se indica."
+type: software
+title: "HabilIA: Diseña herramientas y habilidades que un agente sepa usar"
+version: 1.0.0
+date-released: 2026-12-17
+license: MIT
+url: "https://fborrasumh.github.io/habilia/"
+repository-code: "https://github.com/fborrasumh/habilia"
+authors:
+  - family-names: "Borrás Rocher"
+    given-names: "Fernando"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-5519-4573"

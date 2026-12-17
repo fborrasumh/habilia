@@ -1,0 +1,64 @@
+{
+  "slug": "habilia",
+  "name": "HabilIA",
+  "tagline": "Diseña herramientas y habilidades que un agente sepa usar",
+  "eyebrow": "Herramientas y SKILL.md para agentes · Universidad Miguel Hernández de Elche",
+  "h1": "Herramientas y habilidades *que un agente elige bien*",
+  "lede": "Describe las herramientas y la habilidad (SKILL.md) de tu agente. El código revisa los fallos de diseño más comunes, un modelo elige con solo leer las descripciones y tú ves dónde se equivoca antes de construir nada.",
+  "logo_icon": "sliders",
+  "ia": true,
+  "lang": "es",
+  "langs": [
+    "es",
+    "en",
+    "pt"
+  ],
+  "modules": [
+    "00-utils",
+    "10-persist",
+    "20-providers",
+    "30-verify",
+    "60-nav",
+    "65-i18n",
+    "70-report"
+  ],
+  "app_js": [
+    "datos.js",
+    "nucleo.js",
+    "app.js"
+  ],
+  "i18n": {
+    "en": {
+      "title": "HabilIA · Design tools and skills an agent can use",
+      "eyebrow": "Tools and SKILL.md for agents · Miguel Hernández University of Elche",
+      "h1": "Tools and skills *an agent picks correctly*",
+      "lede": "Describe your agent's tools and its skill (SKILL.md). The code reviews the most common design flaws, a model chooses by reading the descriptions alone, and you see where it goes wrong before building anything."
+    },
+    "pt": {
+      "title": "HabilIA · Desenhe ferramentas e habilidades que um agente saiba usar",
+      "eyebrow": "Ferramentas e SKILL.md para agentes · Universidade Miguel Hernández de Elche",
+      "h1": "Ferramentas e habilidades *que um agente escolhe bem*",
+      "lede": "Descreva as ferramentas e a habilidade (SKILL.md) do seu agente. O código revê os erros de desenho mais comuns, um modelo escolhe lendo apenas as descrições e a pessoa vê onde ele falha antes de construir seja o que for."
+    }
+  },
+  "authors": [
+    {
+      "name": "Fernando Borrás Rocher",
+      "orcid": "0000-0002-5519-4573",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    }
+  ],
+  "idea_credit": "Basada en los artículos de ingeniería de Anthropic «Writing effective tools for agents», «Introducing advanced tool use» y «Equipping agents for the real world with Agent Skills». Aplicación independiente, sin relación con Anthropic.",
+  "catalog": {
+    "cat": "doc",
+    "icon": "ti-tools",
+    "sub_es": "Herramientas y SKILL.md para agentes",
+    "desc_es": "Diseña las herramientas y la habilidad (SKILL.md) de un agente: el código detecta nombres ambiguos, descripciones solapadas y respuestas con ruido; un modelo elige leyendo solo las descripciones y la app mide aciertos en casos de ajuste y de reserva. Exporta la habilidad en ZIP y las herramientas en JSON.",
+    "sub_en": "Tools and SKILL.md for agents",
+    "desc_en": "Design an agent's tools and skill (SKILL.md): the code flags ambiguous names, overlapping descriptions and noisy responses; a model chooses by reading the descriptions alone and the app measures accuracy on tuning and held-out cases. Exports the skill as ZIP and the tools as JSON.",
+    "tit_es": "Todas las titulaciones · Investigación",
+    "comp_es": "Diseño de agentes · Evaluación · Documentación de procesos",
+    "tit_en": "All degrees · Research",
+    "comp_en": "Agent design · Evaluation · Process documentation"
+  }
+}
